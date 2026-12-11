@@ -2,7 +2,7 @@
 
 | Folder | Contents |
 |---|---|
-| [`4_nov05_vo_high_outcar_reduced/`](4_nov05_vo_high_outcar_reduced/) | Training set and fitted potentials (Stage 4, the final training set) |
+| [`4_nov05_vo_high_outcar_reduced/`](4_nov05_vo_high_outcar_reduced/) | Training set and fitted potentials  |
 | [`bulk_lammps_runs/`](bulk_lammps_runs/) | LAMMPS vacancy formation energy test in a 3456-atom bulk cell |
 
 **Atom types** (order in MTP and LAMMPS): H, Li, Al, O
