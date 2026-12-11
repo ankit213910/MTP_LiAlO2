@@ -1,0 +1,25 @@
+#!/bin/bash
+#SBATCH -A <your_account>
+#SBATCH -t 12:00:00
+#SBATCH -p slurm
+#SBATCH -N 2
+#SBATCH --ntasks-per-node=24
+#SBATCH --exclusive
+#SBATCH -J s4_e10_i1000
+#SBATCH -o pic_e10_i1000.out
+#SBATCH -e pic_e10_i1000.err
+#SBATCH --mail-user=<your_email>
+#SBATCH --mail-type=ALL
+#
+# Same modules mlip-2 was built with (MPI build)
+module purge
+module load gcc/11.5.0 openmpi/5.0.7
+
+# Unlimit system resources
+ulimit -s unlimited
+MLP_EXE=mlp
+TMP_DIR=./out
+mkdir -p $TMP_DIR
+
+# Level-6 MTP from scratch. Energy weight 10, force weight 0.01, stress weight 0.001, 1000 iterations.
+mpirun -np $SLURM_NTASKS $MLP_EXE train 06.mtp train.cfg --trained-pot-name=$TMP_DIR/pot_e10_i1000.mtp --max-iter=1000 --energy-weight=10 --force-weight=0.01 --stress-weight=0.001
