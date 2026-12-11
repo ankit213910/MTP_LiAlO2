@@ -1,5 +1,4 @@
 # Improving Defect Energetics in Machine-Learned Potentials for LiAlO₂ Through Energy Separated Training Data
-=========================================================
 
   4_nov05_vo_high_outcar_reduced/   training set and fitted potentials (Stage 4, the final training set)
   bulk_lammps_runs/                 LAMMPS vacancy formation energy test in a 3456-atom bulk cell
