@@ -21,6 +21,11 @@ Potentials
   out/pot_e1_i100.mtp       E 1,  F 0.01, S 0.001, 100 iterations
   out/pot_e10_i1000.mtp     E 10, F 0.01, S 0.001, stopped after 950 of 1000 iterations
 
+How to run the training (needs MLIP-2 "mlp" built with MPI; set the #SBATCH lines and modules first)
+  sbatch mlip_startup_e10_i1000     -> out/pot_e10_i1000.mtp, log pic_e10_i1000.out
+  sbatch mlip_startup_e1_i100       -> out/pot_e1_i100.mtp,   log pic_e1_i100.out
+  Both can run at the same time in this folder.
+
 Other files
   new_outcar_reduced.cfg  the 85 short-range cells added in this stage
   relaxed4.cfg            lowest-energy relaxed DFT cells: perfect -849.935, V_Li -842.794,
