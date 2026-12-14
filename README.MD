@@ -34,8 +34,6 @@ Weights: E = energy, F = force, S = stress.
 |---|---|---|
 | `pot_e1_i100.mtp` | E 1, F 0.01, S 0.001 | at most 100 |
 | `pot_e10_i1000.mtp` | E 10, F 0.01, S 0.001 | at most 1000 |
-| `pot_lvl06.mtp` | level 6, default weights (E 1, F 0.01, S 0.001) | |
-
 Iteration counts are main BFGS iterations after 75 pre-training iterations.
 
 ### Stage 4 results (`runs/stage4`)
