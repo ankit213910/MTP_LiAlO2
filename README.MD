@@ -7,6 +7,7 @@
 
 **Atom types** (order in MTP and LAMMPS): H, Li, Al, O
 
+The [MLIP-2](https://gitlab.com/ashapeev/mlip-2) package was used to perform MTP training.
 ---
 
 ## 4_nov05_vo_high_outcar_reduced
