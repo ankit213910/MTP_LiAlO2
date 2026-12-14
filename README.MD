@@ -6,6 +6,7 @@
 | [`bulk_lammps_runs/`](bulk_lammps_runs/) | LAMMPS vacancy formation energy test in a 3456-atom bulk cell |
 
 **Atom types** (order in MTP and LAMMPS): H, Li, Al, O
+
 The [MLIP-2](https://gitlab.com/ashapeev/mlip-2) package was used to perform MTP training.
 
 
