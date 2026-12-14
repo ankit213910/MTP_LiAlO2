@@ -1,2 +1,0 @@
-potential cell E_min E_npt T_npt
-
